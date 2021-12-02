@@ -1,6 +1,6 @@
 Send a message to another frame.
 
-`import { sendPostMessage, onPostMessage } from "@sinups/post-message";
+```import { sendPostMessage, onPostMessage } from "@sinups/post-message";
 
 // Frame A: send a message to frame B
 sendPostMessage({
@@ -16,4 +16,4 @@ onPostMessage({
     console.log(data); // output: { foo: 'bar' }
   },
 });
-`
+```
